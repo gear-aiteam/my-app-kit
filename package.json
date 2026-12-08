@@ -1,0 +1,20 @@
+{
+  "name": "my-app-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "自分専用アプリにAIの入口を付ける本の、付録のひな形",
+  "scripts": {
+    "test": "node --test \"template/tests/*.test.js\" \"scripts/*.test.mjs\"",
+    "new": "node scripts/new-app.mjs",
+    "template:dev": "node --watch template/server.js --memory"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@supabase/supabase-js": "^2.105.4",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "zod": "^3.25.0"
+  }
+}

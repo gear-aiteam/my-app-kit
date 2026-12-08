@@ -1,0 +1,24 @@
+{
+  "name": "__APP_ID__",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "dev:memory": "node --watch server.js --memory",
+    "build": "node --check server.js && node --check domain.js && node --check public/app.js && node --check public/ui.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@supabase/supabase-js": "^2.105.4",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "zod": "^3.25.0"
+  },
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  }
+}
